@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Conf - Register</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="login-page">
+    <!-- Background Decorative Shapes -->
+    <div class="bg-shape bg-circle-left" aria-hidden="true"></div>
+    <div class="bg-shape bg-squiggle" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <div class="logo-container">
+            <img src="../assets/logo.svg" alt="Coding Conf Logo" class="logo-icon">
+        </div>
+    </header>
+
+    <main class="form-main">
+        <section class="intro-text">
+            <h1>Your Journey to Coding Conf<br>2026 Starts Here!</h1>
+            <p>Secure your spot at next year's biggest coding conference.</p>
+        </section>
+
+        <form id="registration-form" novalidate>
+            <!-- Avatar Upload -->
+            <div class="form-group" id="avatar-group">
+                <label for="avatar-upload">Upload Avatar</label>
+                
+                <!-- Custom Drag & Drop UI -->
+                <div class="upload-box" id="drop-area">
+                    <input type="file" id="avatar-upload" accept="image/png, image/jpeg" hidden>
+                    
+                    <!-- Default State -->
+                    <div class="upload-prompt" id="upload-prompt">
+                        <div class="upload-icon-circle">
+                            <img src="../assets/icon-upload.svg" alt="" aria-hidden="true">
+                        </div>
+                        <span>Drag and drop or click to upload</span>
+                    </div>
+                    
+                    <!-- Image Preview State (Hidden by default) -->
+                    <div class="upload-preview" id="upload-preview" hidden>
+                        <!-- Changed src to your default avatar asset -->
+                        <img src="../assets/image-avatar.jpg" alt="Avatar Preview" id="preview-img">
+                        <div class="upload-actions">
+                            <button type="button" id="remove-btn" class="btn-small">Remove image</button>
+                            <button type="button" id="change-btn" class="btn-small">Change image</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <p class="helper-text" id="avatar-helper">
+                    <img src="../assets/icon-info.svg" alt="" class="info-icon"> Upload your photo (JPG or PNG, max size: 500KB).
+                </p>
+                <span class="error-msg" id="avatar-error" aria-live="polite"></span>
+            </div>
+
+            <!-- Full Name -->
+            <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" name="fullName" required aria-describedby="name-error">
+                <span class="error-msg" id="name-error" aria-live="polite"></span>
+            </div>
+
+            <!-- Email -->
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="example@email.com" required aria-describedby="email-error">
+                <span class="error-msg" id="email-error" aria-live="polite"></span>
+            </div>
+
+            <!-- GitHub -->
+            <div class="form-group">
+                <label for="github">GitHub Username</label>
+                <!-- Pre-filled with your handle -->
+                <input type="text" id="github" name="github" value="@Carissa2512" required aria-describedby="github-error">
+                <span class="error-msg" id="github-error" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn-primary">Generate My Ticket</button>
+        </form>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>Built by <a href="https://github.com/Carissa2512" target="_blank" rel="noopener noreferrer" class="developer-link">@Carissa2512</a></p>
+    </footer>
+
+    <!-- Corrected path to JS -->
+    <script src="../js/validation.js"></script>
+</body>
+</html>
